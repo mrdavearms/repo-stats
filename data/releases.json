@@ -16,7 +16,7 @@
           },
           {
             "name": "Bulk.PDF.Generator.macOS.dmg",
-            "download_count": 5,
+            "download_count": 7,
             "size_bytes": 67274721,
             "installer": true,
             "updater": false,
@@ -24,7 +24,7 @@
           },
           {
             "name": "latest.json",
-            "download_count": 1,
+            "download_count": 2,
             "size_bytes": 118,
             "installer": false,
             "updater": true,
@@ -70,7 +70,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 12,
+            "download_count": 13,
             "size_bytes": 65898481,
             "installer": true,
             "updater": false,
@@ -101,7 +101,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 8,
+            "download_count": 9,
             "size_bytes": 65238641,
             "installer": true,
             "updater": false,
@@ -124,7 +124,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 3,
+            "download_count": 4,
             "size_bytes": 65238724,
             "installer": true,
             "updater": false,
@@ -147,7 +147,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 9,
+            "download_count": 10,
             "size_bytes": 64496385,
             "installer": true,
             "updater": false,
@@ -170,7 +170,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 2,
+            "download_count": 3,
             "size_bytes": 60348635,
             "installer": true,
             "updater": false,
@@ -193,7 +193,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 13,
+            "download_count": 14,
             "size_bytes": 60340329,
             "installer": true,
             "updater": false,
@@ -216,7 +216,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 7,
+            "download_count": 8,
             "size_bytes": 60341879,
             "installer": true,
             "updater": false,
@@ -239,7 +239,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 2,
+            "download_count": 3,
             "size_bytes": 60340944,
             "installer": true,
             "updater": false,
@@ -262,7 +262,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 4,
+            "download_count": 5,
             "size_bytes": 60333635,
             "installer": true,
             "updater": false,
@@ -285,7 +285,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 6,
+            "download_count": 7,
             "size_bytes": 60350593,
             "installer": true,
             "updater": false,
@@ -308,7 +308,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 4,
+            "download_count": 5,
             "size_bytes": 60263331,
             "installer": true,
             "updater": false,
@@ -331,7 +331,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 2,
+            "download_count": 3,
             "size_bytes": 60262674,
             "installer": true,
             "updater": false,
@@ -354,7 +354,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 4,
+            "download_count": 5,
             "size_bytes": 60257863,
             "installer": true,
             "updater": false,
@@ -377,7 +377,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 2,
+            "download_count": 3,
             "size_bytes": 60254394,
             "installer": true,
             "updater": false,
@@ -400,7 +400,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 1,
+            "download_count": 2,
             "size_bytes": 60253883,
             "installer": true,
             "updater": false,
@@ -423,7 +423,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 1,
+            "download_count": 2,
             "size_bytes": 60254842,
             "installer": true,
             "updater": false,
@@ -446,7 +446,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 1,
+            "download_count": 2,
             "size_bytes": 60254325,
             "installer": true,
             "updater": false,
@@ -469,7 +469,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 3,
+            "download_count": 4,
             "size_bytes": 60103501,
             "installer": true,
             "updater": false,
@@ -492,7 +492,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 1,
+            "download_count": 2,
             "size_bytes": 60104068,
             "installer": true,
             "updater": false,
@@ -515,7 +515,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 3,
+            "download_count": 4,
             "size_bytes": 60100789,
             "installer": true,
             "updater": false,
@@ -538,7 +538,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 1,
+            "download_count": 2,
             "size_bytes": 63043288,
             "installer": true,
             "updater": false,
@@ -567,7 +567,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 2,
+            "download_count": 3,
             "size_bytes": 63033996,
             "installer": true,
             "updater": false,
@@ -582,7 +582,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 1,
+            "download_count": 2,
             "size_bytes": 63036192,
             "installer": true,
             "updater": false,
@@ -612,7 +612,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 1,
+            "download_count": 2,
             "size_bytes": 62243463,
             "installer": true,
             "updater": false,
@@ -683,7 +683,7 @@
         "assets": [
           {
             "name": "Bulk.PDF.Generator.exe",
-            "download_count": 1,
+            "download_count": 2,
             "size_bytes": 62240475,
             "installer": true,
             "updater": false,
@@ -1809,6 +1809,11 @@
         "date": "2026-12-04",
         "total_downloads": 262,
         "update_checks": 5
+      },
+      {
+        "date": "2026-12-05",
+        "total_downloads": 289,
+        "update_checks": 6
       }
     ],
     "asset_history": [
@@ -43237,6 +43242,323 @@
             "download_count": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-05",
+        "assets": [
+          {
+            "tag": "v2.18",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 8
+          },
+          {
+            "tag": "v2.18",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 7
+          },
+          {
+            "tag": "v2.18-beta",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 1
+          },
+          {
+            "tag": "v2.18-beta",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 1
+          },
+          {
+            "tag": "v2.17",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 13
+          },
+          {
+            "tag": "v2.17",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 15
+          },
+          {
+            "tag": "v2.16",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 9
+          },
+          {
+            "tag": "v2.16",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 4
+          },
+          {
+            "tag": "v2.15",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 4
+          },
+          {
+            "tag": "v2.15",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 2
+          },
+          {
+            "tag": "v2.14",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 10
+          },
+          {
+            "tag": "v2.14",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 6
+          },
+          {
+            "tag": "v2.13",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v2.13",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 5
+          },
+          {
+            "tag": "v2.12.2",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 14
+          },
+          {
+            "tag": "v2.12.2",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 5
+          },
+          {
+            "tag": "v2.12.1",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 8
+          },
+          {
+            "tag": "v2.12.1",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 8
+          },
+          {
+            "tag": "v2.12",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v2.12",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 4
+          },
+          {
+            "tag": "v2.11.1",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 5
+          },
+          {
+            "tag": "v2.11.1",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 53
+          },
+          {
+            "tag": "v2.11",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 7
+          },
+          {
+            "tag": "v2.11",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 6
+          },
+          {
+            "tag": "v2.10",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 5
+          },
+          {
+            "tag": "v2.10",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 11
+          },
+          {
+            "tag": "v2.9",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v2.9",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 5
+          },
+          {
+            "tag": "v2.8",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 5
+          },
+          {
+            "tag": "v2.8",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 5
+          },
+          {
+            "tag": "v2.7.5",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v2.7.5",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 3
+          },
+          {
+            "tag": "v2.7.4",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 2
+          },
+          {
+            "tag": "v2.7.4",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 5
+          },
+          {
+            "tag": "v2.7.3",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 2
+          },
+          {
+            "tag": "v2.7.3",
+            "name": "Bulk.PDF.Generator.macOS.dmg",
+            "platform": "mac",
+            "download_count": 3
+          },
+          {
+            "tag": "v2.7.2",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 2
+          },
+          {
+            "tag": "v2.7.2",
+            "name": "Bulk.PDF.Generator.macOS.zip",
+            "platform": "mac",
+            "download_count": 1
+          },
+          {
+            "tag": "v2.7.1",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 4
+          },
+          {
+            "tag": "v2.7.1",
+            "name": "Bulk.PDF.Generator.macOS.zip",
+            "platform": "mac",
+            "download_count": 4
+          },
+          {
+            "tag": "v2.7",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 2
+          },
+          {
+            "tag": "v2.7",
+            "name": "Bulk.PDF.Generator.macOS.zip",
+            "platform": "mac",
+            "download_count": 1
+          },
+          {
+            "tag": "v2.6",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 4
+          },
+          {
+            "tag": "v2.6",
+            "name": "Bulk.PDF.Generator.macOS.zip",
+            "platform": "mac",
+            "download_count": 3
+          },
+          {
+            "tag": "v2.5.6",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 2
+          },
+          {
+            "tag": "v2.5.6",
+            "name": "Bulk.PDF.Generator.Mac.dmg",
+            "platform": "mac",
+            "download_count": 2
+          },
+          {
+            "tag": "v2.5.4",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v2.5.3",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 2
+          },
+          {
+            "tag": "v2.5",
+            "name": "Bulk.PDF.Generator.Mac.dmg",
+            "platform": "mac",
+            "download_count": 1
+          },
+          {
+            "tag": "v2.1",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 2
+          },
+          {
+            "tag": "v2.1",
+            "name": "Sample.Files.zip",
+            "platform": "other",
+            "download_count": 1
+          },
+          {
+            "tag": "v2.0",
+            "name": "Bulk.PDF.Generator.exe",
+            "platform": "windows",
+            "download_count": 2
+          }
+        ]
       }
     ]
   },
@@ -43446,7 +43768,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.9.4.exe",
-            "download_count": 25,
+            "download_count": 26,
             "size_bytes": 562160948,
             "installer": true,
             "updater": false,
@@ -43501,7 +43823,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.9.3.exe",
-            "download_count": 6,
+            "download_count": 7,
             "size_bytes": 562132019,
             "installer": true,
             "updater": false,
@@ -43556,7 +43878,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.9.2.exe",
-            "download_count": 28,
+            "download_count": 29,
             "size_bytes": 562032567,
             "installer": true,
             "updater": false,
@@ -43611,7 +43933,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.9.1.exe",
-            "download_count": 2,
+            "download_count": 3,
             "size_bytes": 562030251,
             "installer": true,
             "updater": false,
@@ -43666,7 +43988,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.9.0.exe",
-            "download_count": 3,
+            "download_count": 4,
             "size_bytes": 562050850,
             "installer": true,
             "updater": false,
@@ -43721,7 +44043,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.8.0.exe",
-            "download_count": 25,
+            "download_count": 26,
             "size_bytes": 561312194,
             "installer": true,
             "updater": false,
@@ -43776,7 +44098,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.7.1.exe",
-            "download_count": 2,
+            "download_count": 3,
             "size_bytes": 555987033,
             "installer": true,
             "updater": false,
@@ -43831,7 +44153,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.7.0.exe",
-            "download_count": 1,
+            "download_count": 2,
             "size_bytes": 555987508,
             "installer": true,
             "updater": false,
@@ -43886,7 +44208,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.6.2.exe",
-            "download_count": 3,
+            "download_count": 4,
             "size_bytes": 555978628,
             "installer": true,
             "updater": false,
@@ -43941,7 +44263,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.6.1.exe",
-            "download_count": 3,
+            "download_count": 4,
             "size_bytes": 555979248,
             "installer": true,
             "updater": false,
@@ -43996,7 +44318,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.6.0.exe",
-            "download_count": 4,
+            "download_count": 5,
             "size_bytes": 558469313,
             "installer": true,
             "updater": false,
@@ -44051,7 +44373,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.5.1.exe",
-            "download_count": 6,
+            "download_count": 7,
             "size_bytes": 558215674,
             "installer": true,
             "updater": false,
@@ -44106,7 +44428,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.5.0.exe",
-            "download_count": 3,
+            "download_count": 4,
             "size_bytes": 553512602,
             "installer": true,
             "updater": false,
@@ -44161,7 +44483,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.4.0.exe",
-            "download_count": 2,
+            "download_count": 3,
             "size_bytes": 552908324,
             "installer": true,
             "updater": false,
@@ -44216,7 +44538,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.3.2.exe",
-            "download_count": 22,
+            "download_count": 23,
             "size_bytes": 552221639,
             "installer": true,
             "updater": false,
@@ -44271,7 +44593,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.3.1.exe",
-            "download_count": 1,
+            "download_count": 2,
             "size_bytes": 552219306,
             "installer": true,
             "updater": false,
@@ -44326,7 +44648,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.3.0.exe",
-            "download_count": 3,
+            "download_count": 4,
             "size_bytes": 551916848,
             "installer": true,
             "updater": false,
@@ -44381,7 +44703,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.2.0.exe",
-            "download_count": 14,
+            "download_count": 15,
             "size_bytes": 551549461,
             "installer": true,
             "updater": false,
@@ -44436,7 +44758,7 @@
           },
           {
             "name": "Redaction-Tool-Setup-1.1.0.exe",
-            "download_count": 2,
+            "download_count": 3,
             "size_bytes": 710998050,
             "installer": true,
             "updater": false,
@@ -45600,6 +45922,11 @@
         "date": "2026-12-04",
         "total_downloads": 401,
         "update_checks": 349
+      },
+      {
+        "date": "2026-12-05",
+        "total_downloads": 420,
+        "update_checks": 349
       }
     ],
     "asset_history": [
@@ -75064,6 +75391,287 @@
             "download_count": 4
           }
         ]
+      },
+      {
+        "date": "2026-12-05",
+        "assets": [
+          {
+            "tag": "v1.9.7",
+            "name": "Redaction-Tool-1.9.7-arm64.dmg",
+            "platform": "mac",
+            "download_count": 10
+          },
+          {
+            "tag": "v1.9.7",
+            "name": "Redaction-Tool-Setup-1.9.7.exe",
+            "platform": "windows",
+            "download_count": 13
+          },
+          {
+            "tag": "v1.9.6",
+            "name": "Redaction-Tool-1.9.6-arm64.dmg",
+            "platform": "mac",
+            "download_count": 4
+          },
+          {
+            "tag": "v1.9.6",
+            "name": "Redaction-Tool-Setup-1.9.6.exe",
+            "platform": "windows",
+            "download_count": 10
+          },
+          {
+            "tag": "v1.9.5",
+            "name": "Redaction-Tool-1.9.5-arm64.dmg",
+            "platform": "mac",
+            "download_count": 2
+          },
+          {
+            "tag": "v1.9.5",
+            "name": "Redaction-Tool-Setup-1.9.5.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v1.9.4",
+            "name": "Redaction-Tool-1.9.4-arm64.dmg",
+            "platform": "mac",
+            "download_count": 10
+          },
+          {
+            "tag": "v1.9.4",
+            "name": "Redaction-Tool-Setup-1.9.4.exe",
+            "platform": "windows",
+            "download_count": 26
+          },
+          {
+            "tag": "v1.9.3",
+            "name": "Redaction-Tool-1.9.3-arm64.dmg",
+            "platform": "mac",
+            "download_count": 3
+          },
+          {
+            "tag": "v1.9.3",
+            "name": "Redaction-Tool-Setup-1.9.3.exe",
+            "platform": "windows",
+            "download_count": 7
+          },
+          {
+            "tag": "v1.9.2",
+            "name": "Redaction-Tool-1.9.2-arm64.dmg",
+            "platform": "mac",
+            "download_count": 7
+          },
+          {
+            "tag": "v1.9.2",
+            "name": "Redaction-Tool-Setup-1.9.2.exe",
+            "platform": "windows",
+            "download_count": 29
+          },
+          {
+            "tag": "v1.9.1",
+            "name": "Redaction-Tool-1.9.1-arm64.dmg",
+            "platform": "mac",
+            "download_count": 3
+          },
+          {
+            "tag": "v1.9.1",
+            "name": "Redaction-Tool-Setup-1.9.1.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v1.9.0",
+            "name": "Redaction-Tool-1.9.0-arm64.dmg",
+            "platform": "mac",
+            "download_count": 3
+          },
+          {
+            "tag": "v1.9.0",
+            "name": "Redaction-Tool-Setup-1.9.0.exe",
+            "platform": "windows",
+            "download_count": 4
+          },
+          {
+            "tag": "v1.8.0",
+            "name": "Redaction-Tool-1.8.0-arm64.dmg",
+            "platform": "mac",
+            "download_count": 4
+          },
+          {
+            "tag": "v1.8.0",
+            "name": "Redaction-Tool-Setup-1.8.0.exe",
+            "platform": "windows",
+            "download_count": 26
+          },
+          {
+            "tag": "v1.7.1",
+            "name": "Redaction-Tool-1.7.1-arm64.dmg",
+            "platform": "mac",
+            "download_count": 5
+          },
+          {
+            "tag": "v1.7.1",
+            "name": "Redaction-Tool-Setup-1.7.1.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v1.7.0",
+            "name": "Redaction-Tool-1.7.0-arm64.dmg",
+            "platform": "mac",
+            "download_count": 2
+          },
+          {
+            "tag": "v1.7.0",
+            "name": "Redaction-Tool-Setup-1.7.0.exe",
+            "platform": "windows",
+            "download_count": 2
+          },
+          {
+            "tag": "v1.6.2",
+            "name": "Redaction-Tool-1.6.2-arm64.dmg",
+            "platform": "mac",
+            "download_count": 6
+          },
+          {
+            "tag": "v1.6.2",
+            "name": "Redaction-Tool-Setup-1.6.2.exe",
+            "platform": "windows",
+            "download_count": 4
+          },
+          {
+            "tag": "v1.6.1",
+            "name": "Redaction-Tool-1.6.1-arm64.dmg",
+            "platform": "mac",
+            "download_count": 3
+          },
+          {
+            "tag": "v1.6.1",
+            "name": "Redaction-Tool-Setup-1.6.1.exe",
+            "platform": "windows",
+            "download_count": 4
+          },
+          {
+            "tag": "v1.6.0",
+            "name": "Redaction-Tool-1.6.0-arm64.dmg",
+            "platform": "mac",
+            "download_count": 1
+          },
+          {
+            "tag": "v1.6.0",
+            "name": "Redaction-Tool-Setup-1.6.0.exe",
+            "platform": "windows",
+            "download_count": 5
+          },
+          {
+            "tag": "v1.5.1",
+            "name": "Redaction-Tool-1.5.1-arm64.dmg",
+            "platform": "mac",
+            "download_count": 3
+          },
+          {
+            "tag": "v1.5.1",
+            "name": "Redaction-Tool-Setup-1.5.1.exe",
+            "platform": "windows",
+            "download_count": 7
+          },
+          {
+            "tag": "v1.5.0",
+            "name": "Redaction-Tool-1.5.0-arm64.dmg",
+            "platform": "mac",
+            "download_count": 5
+          },
+          {
+            "tag": "v1.5.0",
+            "name": "Redaction-Tool-Setup-1.5.0.exe",
+            "platform": "windows",
+            "download_count": 4
+          },
+          {
+            "tag": "v1.4.0",
+            "name": "Redaction-Tool-1.4.0-arm64.dmg",
+            "platform": "mac",
+            "download_count": 1
+          },
+          {
+            "tag": "v1.4.0",
+            "name": "Redaction-Tool-Setup-1.4.0.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v1.3.2",
+            "name": "Redaction-Tool-1.3.2-arm64.dmg",
+            "platform": "mac",
+            "download_count": 11
+          },
+          {
+            "tag": "v1.3.2",
+            "name": "Redaction-Tool-Setup-1.3.2.exe",
+            "platform": "windows",
+            "download_count": 23
+          },
+          {
+            "tag": "v1.3.1",
+            "name": "Redaction-Tool-1.3.1-arm64.dmg",
+            "platform": "mac",
+            "download_count": 0
+          },
+          {
+            "tag": "v1.3.1",
+            "name": "Redaction-Tool-Setup-1.3.1.exe",
+            "platform": "windows",
+            "download_count": 2
+          },
+          {
+            "tag": "v1.3.0",
+            "name": "Redaction-Tool-1.3.0-arm64.dmg",
+            "platform": "mac",
+            "download_count": 122
+          },
+          {
+            "tag": "v1.3.0",
+            "name": "Redaction-Tool-Setup-1.3.0.exe",
+            "platform": "windows",
+            "download_count": 4
+          },
+          {
+            "tag": "v1.2.0",
+            "name": "Redaction-Tool-1.2.0-arm64.dmg",
+            "platform": "mac",
+            "download_count": 9
+          },
+          {
+            "tag": "v1.2.0",
+            "name": "Redaction-Tool-Setup-1.2.0.exe",
+            "platform": "windows",
+            "download_count": 15
+          },
+          {
+            "tag": "v1.1.0",
+            "name": "Redaction-Tool-1.1.0-arm64.dmg",
+            "platform": "mac",
+            "download_count": 1
+          },
+          {
+            "tag": "v1.1.0",
+            "name": "Redaction-Tool-Setup-1.1.0.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v1.0.0",
+            "name": "Redaction.Tool-1.0.0-arm64.dmg",
+            "platform": "mac",
+            "download_count": 1
+          },
+          {
+            "tag": "v0.1.0",
+            "name": "Redaction.Tool-0.1.0-arm64.dmg",
+            "platform": "mac",
+            "download_count": 4
+          }
+        ]
       }
     ]
   },
@@ -75690,6 +76298,11 @@
         "date": "2026-12-04",
         "total_downloads": 0,
         "update_checks": 0
+      },
+      {
+        "date": "2026-12-05",
+        "total_downloads": 0,
+        "update_checks": 0
       }
     ],
     "asset_history": [
@@ -76240,6 +76853,10 @@
       {
         "date": "2026-12-04",
         "assets": []
+      },
+      {
+        "date": "2026-12-05",
+        "assets": []
       }
     ]
   },
@@ -76268,7 +76885,7 @@
           },
           {
             "name": "NAPLAN.Cohort.Tracker_1.3.0_x64-setup.exe",
-            "download_count": 16,
+            "download_count": 17,
             "size_bytes": 6383002,
             "installer": true,
             "updater": false,
@@ -76347,7 +76964,7 @@
           },
           {
             "name": "NAPLAN.Cohort.Tracker_1.2.1_x64-setup.exe",
-            "download_count": 23,
+            "download_count": 24,
             "size_bytes": 6397183,
             "installer": true,
             "updater": false,
@@ -76426,7 +77043,7 @@
           },
           {
             "name": "NAPLAN.Cohort.Tracker_1.2.0_x64-setup.exe",
-            "download_count": 6,
+            "download_count": 7,
             "size_bytes": 6395957,
             "installer": true,
             "updater": false,
@@ -76505,7 +77122,7 @@
           },
           {
             "name": "NAPLAN.Cohort.Tracker_1.1.1_x64-setup.exe",
-            "download_count": 25,
+            "download_count": 26,
             "size_bytes": 6393196,
             "installer": true,
             "updater": false,
@@ -76584,7 +77201,7 @@
           },
           {
             "name": "NAPLAN.Cohort.Tracker_1.1.0_x64-setup.exe",
-            "download_count": 4,
+            "download_count": 5,
             "size_bytes": 6392705,
             "installer": true,
             "updater": false,
@@ -76663,7 +77280,7 @@
           },
           {
             "name": "NAPLAN.Cohort.Tracker_1.0.1_x64-setup.exe",
-            "download_count": 2,
+            "download_count": 3,
             "size_bytes": 6389045,
             "installer": true,
             "updater": false,
@@ -77340,6 +77957,11 @@
       {
         "date": "2026-12-04",
         "total_downloads": 93,
+        "update_checks": 151
+      },
+      {
+        "date": "2026-12-05",
+        "total_downloads": 99,
         "update_checks": 151
       }
     ],
@@ -90520,6 +91142,119 @@
             "download_count": 0
           }
         ]
+      },
+      {
+        "date": "2026-12-05",
+        "assets": [
+          {
+            "tag": "v1.3.0",
+            "name": "NAPLAN.Cohort.Tracker_1.3.0_universal.dmg",
+            "platform": "mac",
+            "download_count": 5
+          },
+          {
+            "tag": "v1.3.0",
+            "name": "NAPLAN.Cohort.Tracker_1.3.0_x64-setup.exe",
+            "platform": "windows",
+            "download_count": 17
+          },
+          {
+            "tag": "v1.3.0",
+            "name": "NAPLAN.Cohort.Tracker_1.3.0_x64_en-US.msi",
+            "platform": "windows",
+            "download_count": 1
+          },
+          {
+            "tag": "v1.2.1",
+            "name": "NAPLAN.Cohort.Tracker_1.2.1_universal.dmg",
+            "platform": "mac",
+            "download_count": 3
+          },
+          {
+            "tag": "v1.2.1",
+            "name": "NAPLAN.Cohort.Tracker_1.2.1_x64-setup.exe",
+            "platform": "windows",
+            "download_count": 24
+          },
+          {
+            "tag": "v1.2.1",
+            "name": "NAPLAN.Cohort.Tracker_1.2.1_x64_en-US.msi",
+            "platform": "windows",
+            "download_count": 1
+          },
+          {
+            "tag": "v1.2.0",
+            "name": "NAPLAN.Cohort.Tracker_1.2.0_universal.dmg",
+            "platform": "mac",
+            "download_count": 0
+          },
+          {
+            "tag": "v1.2.0",
+            "name": "NAPLAN.Cohort.Tracker_1.2.0_x64-setup.exe",
+            "platform": "windows",
+            "download_count": 7
+          },
+          {
+            "tag": "v1.2.0",
+            "name": "NAPLAN.Cohort.Tracker_1.2.0_x64_en-US.msi",
+            "platform": "windows",
+            "download_count": 0
+          },
+          {
+            "tag": "v1.1.1",
+            "name": "NAPLAN.Cohort.Tracker_1.1.1_universal.dmg",
+            "platform": "mac",
+            "download_count": 2
+          },
+          {
+            "tag": "v1.1.1",
+            "name": "NAPLAN.Cohort.Tracker_1.1.1_x64-setup.exe",
+            "platform": "windows",
+            "download_count": 26
+          },
+          {
+            "tag": "v1.1.1",
+            "name": "NAPLAN.Cohort.Tracker_1.1.1_x64_en-US.msi",
+            "platform": "windows",
+            "download_count": 0
+          },
+          {
+            "tag": "v1.1.0",
+            "name": "NAPLAN.Cohort.Tracker_1.1.0_universal.dmg",
+            "platform": "mac",
+            "download_count": 2
+          },
+          {
+            "tag": "v1.1.0",
+            "name": "NAPLAN.Cohort.Tracker_1.1.0_x64-setup.exe",
+            "platform": "windows",
+            "download_count": 5
+          },
+          {
+            "tag": "v1.1.0",
+            "name": "NAPLAN.Cohort.Tracker_1.1.0_x64_en-US.msi",
+            "platform": "windows",
+            "download_count": 2
+          },
+          {
+            "tag": "v1.0.1",
+            "name": "NAPLAN.Cohort.Tracker_1.0.1_universal.dmg",
+            "platform": "mac",
+            "download_count": 1
+          },
+          {
+            "tag": "v1.0.1",
+            "name": "NAPLAN.Cohort.Tracker_1.0.1_x64-setup.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v1.0.1",
+            "name": "NAPLAN.Cohort.Tracker_1.0.1_x64_en-US.msi",
+            "platform": "windows",
+            "download_count": 0
+          }
+        ]
       }
     ]
   },
@@ -92006,6 +92741,11 @@
       },
       {
         "date": "2026-12-04",
+        "total_downloads": 93,
+        "update_checks": 167
+      },
+      {
+        "date": "2026-12-05",
         "total_downloads": 93,
         "update_checks": 167
       }
@@ -102603,6 +103343,215 @@
       },
       {
         "date": "2026-12-04",
+        "assets": [
+          {
+            "tag": "v0.13.2",
+            "name": "Locker-Manager-0.13.2-universal.dmg",
+            "platform": "mac",
+            "download_count": 4
+          },
+          {
+            "tag": "v0.13.2",
+            "name": "Locker-Manager-Setup-0.13.2.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v0.13.1",
+            "name": "Locker-Manager-0.13.1-universal.dmg",
+            "platform": "mac",
+            "download_count": 1
+          },
+          {
+            "tag": "v0.13.1",
+            "name": "Locker-Manager-Setup-0.13.1.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v0.13.0",
+            "name": "Locker-Manager-0.13.0-universal.dmg",
+            "platform": "mac",
+            "download_count": 1
+          },
+          {
+            "tag": "v0.13.0",
+            "name": "Locker-Manager-Setup-0.13.0.exe",
+            "platform": "windows",
+            "download_count": 2
+          },
+          {
+            "tag": "v0.12.1",
+            "name": "Locker-Manager-0.12.1-universal.dmg",
+            "platform": "mac",
+            "download_count": 1
+          },
+          {
+            "tag": "v0.12.1",
+            "name": "Locker-Manager-Setup-0.12.1.exe",
+            "platform": "windows",
+            "download_count": 2
+          },
+          {
+            "tag": "v0.12.0",
+            "name": "Locker-Manager-0.12.0-universal.dmg",
+            "platform": "mac",
+            "download_count": 3
+          },
+          {
+            "tag": "v0.12.0",
+            "name": "Locker-Manager-Setup-0.12.0.exe",
+            "platform": "windows",
+            "download_count": 4
+          },
+          {
+            "tag": "v0.11.4",
+            "name": "Locker-Manager-0.11.4-universal.dmg",
+            "platform": "mac",
+            "download_count": 1
+          },
+          {
+            "tag": "v0.11.4",
+            "name": "Locker-Manager-Setup-0.11.4.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v0.10.0",
+            "name": "Locker-Manager-0.10.0-universal.dmg",
+            "platform": "mac",
+            "download_count": 5
+          },
+          {
+            "tag": "v0.10.0",
+            "name": "Locker-Manager-Setup-0.10.0.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v0.9.0",
+            "name": "Locker-Manager-0.9.0-universal.dmg",
+            "platform": "mac",
+            "download_count": 2
+          },
+          {
+            "tag": "v0.9.0",
+            "name": "Locker-Manager-Setup-0.9.0.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v0.8.0",
+            "name": "Locker-Manager-0.8.0-universal.dmg",
+            "platform": "mac",
+            "download_count": 3
+          },
+          {
+            "tag": "v0.8.0",
+            "name": "Locker-Manager-Setup-0.8.0.exe",
+            "platform": "windows",
+            "download_count": 4
+          },
+          {
+            "tag": "v0.7.0",
+            "name": "Locker-Manager-0.7.0-universal.dmg",
+            "platform": "mac",
+            "download_count": 2
+          },
+          {
+            "tag": "v0.7.0",
+            "name": "Locker-Manager-Setup-0.7.0.exe",
+            "platform": "windows",
+            "download_count": 4
+          },
+          {
+            "tag": "v0.6.0",
+            "name": "Locker-Manager-0.6.0-universal.dmg",
+            "platform": "mac",
+            "download_count": 2
+          },
+          {
+            "tag": "v0.6.0",
+            "name": "Locker-Manager-Setup-0.6.0.exe",
+            "platform": "windows",
+            "download_count": 4
+          },
+          {
+            "tag": "v0.5.0",
+            "name": "Locker-Manager-0.5.0-universal.dmg",
+            "platform": "mac",
+            "download_count": 2
+          },
+          {
+            "tag": "v0.5.0",
+            "name": "Locker-Manager-Setup-0.5.0.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v0.4.0",
+            "name": "Locker-Manager-0.4.0-universal.dmg",
+            "platform": "mac",
+            "download_count": 2
+          },
+          {
+            "tag": "v0.4.0",
+            "name": "Locker-Manager-Setup-0.4.0.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v0.2.0",
+            "name": "Locker-Manager-0.2.0-universal.dmg",
+            "platform": "mac",
+            "download_count": 2
+          },
+          {
+            "tag": "v0.2.0",
+            "name": "Locker-Manager-Setup-0.2.0.exe",
+            "platform": "windows",
+            "download_count": 4
+          },
+          {
+            "tag": "v0.1.0",
+            "name": "Locker-Manager-0.1.0-universal.dmg",
+            "platform": "mac",
+            "download_count": 2
+          },
+          {
+            "tag": "v0.1.0",
+            "name": "Locker-Manager-Setup-0.1.0.exe",
+            "platform": "windows",
+            "download_count": 3
+          },
+          {
+            "tag": "v0.0.2",
+            "name": "Locker-Manager-0.0.2-universal.dmg",
+            "platform": "mac",
+            "download_count": 4
+          },
+          {
+            "tag": "v0.0.2",
+            "name": "Locker-Manager-Setup-0.0.2.exe",
+            "platform": "windows",
+            "download_count": 4
+          },
+          {
+            "tag": "v0.0.1",
+            "name": "Locker-Manager-0.0.1-universal.dmg",
+            "platform": "mac",
+            "download_count": 3
+          },
+          {
+            "tag": "v0.0.1",
+            "name": "Locker-Manager-Setup-0.0.1.exe",
+            "platform": "windows",
+            "download_count": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-05",
         "assets": [
           {
             "tag": "v0.13.2",

@@ -60,7 +60,7 @@ Its asset list and download page: *Locker Manager* in the reference doc.
 ## Adding a tracked repo
 
 **Public repos** (persisted to `data/*.json` + shown on dashboard + emailed) are defined in two places that must stay in sync:
-1. **Workflow**: `REPOS` array (line ~25) and email loop repo list
+1. **Workflow**: `REPOS` array (in the collect step) and email loop repo list
 2. **Dashboard**: `REPO_NAMES` array and the repo selector buttons in HTML
 
 When adding a new public repo, update both files.

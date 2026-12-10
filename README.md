@@ -1,6 +1,6 @@
 # GitHub Repo Stats
 
-A self-hosted dashboard that tracks download counts, page views, unique visitors, referral sources, and clone data for two public GitHub repositories. Hosted on GitHub Pages with no backend, no database, and no build step.
+A self-hosted dashboard that tracks download counts, page views, unique visitors, referral sources, and clone data for five public GitHub repositories. Hosted on GitHub Pages with no backend, no database, and no build step.
 
 **Live dashboard:** https://mrdavearms.github.io/repo-stats/
 
@@ -8,6 +8,11 @@ A self-hosted dashboard that tracks download counts, page views, unique visitors
 
 - [bulk-pdf-extractor-and-generator](https://github.com/mrdavearms/bulk-pdf-extractor-and-generator)
 - [student-doc-redactor](https://github.com/mrdavearms/student-doc-redactor)
+- [naplan-cohort-tracker](https://github.com/mrdavearms/naplan-cohort-tracker)
+- [naplan-cohort-tracker-releases](https://github.com/mrdavearms/naplan-cohort-tracker-releases)
+- [locker-manager](https://github.com/mrdavearms/locker-manager)
+
+The dashboard shows one card per app, so the two NAPLAN repos share one card.
 
 ## Architecture
 

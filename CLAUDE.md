@@ -18,6 +18,15 @@ The repo has only `main`, and Dave approves pushes to it.
 - **The workflow commits to `main` directly** (via the bot). If you're working on changes locally, pull before pushing to avoid conflicts.
 - **A stale local clone makes the data look "frozen" even when nothing is broken.** The bot pushes a new data commit every day, so a local checkout goes out of date fast. Before concluding the pipeline is dead because the latest date looks old, `git fetch` and compare `HEAD` vs `origin/main` — the live data lives on the remote, not your working copy. (This is the usual cause of a "my stats stopped updating / look wrong" scare.)
 
+## Stop and ask Dave first
+
+These are hard or impossible to undo:
+
+- **Rewriting, reformatting or back-filling past entries in `data/*.json`.** GitHub keeps traffic for only 14 days, so these files are the only copy of everything older.
+- **Changing the shape of the data files** (renaming or removing a field). The dashboard and the email read old entries too.
+- **Changing the schedule, disabling the workflow, or changing who gets the email.**
+- **Anything touching the three secrets** (rotating the token or the Gmail app password).
+
 ## Do not re-propose
 
 **NAPLAN is two repos, and that is deliberate.** `naplan-cohort-tracker` is the source repo: its `release.yml` builds the installers and creates every release as a **draft** (`releaseDraft: true`) so they can be reviewed, then mirrors the public downloads — plus a Pages install page — to `naplan-cohort-tracker-releases`. So the source repo has **zero public releases by design** and the mirror holds all the real download numbers. Both are tracked: source for traffic/stars, mirror for downloads. Do not "fix" the drafts by publishing them — that creates a duplicate public download point outside the install page and outside the mirror's stats. (This was misdiagnosed as a broken release pipeline on 2026-07-20; it is not.)
@@ -39,7 +48,7 @@ The workflow checks token expiry via the `github-authentication-token-expiration
 - **Absence of data is never zero.** Two separate bugs came from the same mistake and both are now guarded — keep the rule in mind before adding any new metric:
   1. **Draft releases are excluded from download counts** (`select(.draft | not)` when building the release snapshot). Draft assets are reachable only with push access, so their `download_count` is the maintainer/CI, never the public. Counting them reported phantom installs for `naplan-cohort-tracker`.
   2. **A failed fetch skips its write rather than recording 0.** All API calls go through `gh_fetch()` (5 attempts, linear backoff, non-zero return on total failure); each write is guarded by a `*_OK` flag. A GitHub partial outage on 2026-07-20 previously wrote `0 downloads` over the mirror's true 72 and zeroed star/fork/watcher counts. `views`/`clones`/`star_events` merge additively so an empty body is already a no-op there and they need no guard.
-  To verify the guards still hold, stub `curl() { return 22; }` over the extracted collection step against a copy of `data/` and assert both JSON files come back byte-identical.
+  `scripts/verify.sh` checks the guards still hold: it runs the collection step with every `curl` failing against a copy of `data/` and fails unless both JSON files come back byte-identical.
 - **Deduplication by date**: Traffic data merges by replacing existing entries for the same date (GitHub updates current-day counts on subsequent calls). Never duplicate a date.
 - **Referrer `unique` field can be null**: GitHub's API sometimes returns null for referrer unique counts. The dashboard displays `—` and the workflow coalesces to 0.
 - **YAML-safe shell**: Heredocs with colons break YAML parsing. All email/HTML content is built via `printf` and shell variables, never raw heredocs with colons at line start.
@@ -81,6 +90,11 @@ It shows **one card per app**, not per repo: the `APPS` array maps a label to a 
 ## Common commands
 
 ```bash
+# Check a change end to end, offline (YAML, failed-fetch guard, email build,
+# warning banner). About 10 s, no API calls, no mail. The verify skill
+# (.claude/skills/verify) runs this, then looks at the email and dashboard.
+scripts/verify.sh
+
 # Trigger manual data collection
 gh workflow run collect-stats.yml --repo mrdavearms/repo-stats
 
@@ -91,7 +105,7 @@ gh run list --repo mrdavearms/repo-stats --limit 5
 ruby -ryaml -e "YAML.load_file('.github/workflows/collect-stats.yml'); puts 'OK'"
 ```
 
-Offline-testing the email step, run logs and data counts: *Common Tasks* in the reference doc.
+Run logs and data counts: *Common Tasks* in the reference doc.
 
 ## Where the detail lives
 

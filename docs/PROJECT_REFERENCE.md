@@ -58,7 +58,7 @@ Layout, top to bottom:
 - **Per app**: stars/forks/watching; three cards **Views (date)**, **Clones (date)**, **Downloads (all-time)** with the change since the previous snapshot; then **New downloads** (yesterday, per version and platform, e.g. "v1.9.2 Windows ×2, v1.9.2 Mac ×1", plus update checks), **Last 7 days** (downloads with Windows/Mac split and top versions; update checks; views/unique/clones; views trend vs last week), **All-time** (downloads with platform split, update checks, views), **Where visitors came from (14d)** (top 5 referrers with unique counts), **Release pages (14d)** (views/unique of `/releases*` paths = people who went looking for the download) and **Top pages**.
 - **Legend** explaining what downloads, update checks, views/clones and referrers do and do not mean.
 
-**Offline test** (no mail, no API): extract the step, stub `curl`, run it in a copy of the repo. See "Common Tasks". To exercise the per-version deltas, clone the last `asset_history` entry as yesterday with a few counts subtracted.
+**Offline test** (no mail, no API): `scripts/verify.sh` builds the email from a copy of `data/` with `curl` stubbed and saves it as `.verify/email/email.html`. The verify skill (`.claude/skills/verify/SKILL.md`) says how to look at it and how to exercise the per-version deltas (clone the last `asset_history` entry as yesterday with a few counts subtracted).
 
 ## Things to Watch Out For
 
@@ -90,10 +90,11 @@ ruby -ryaml -e "YAML.load_file('.github/workflows/collect-stats.yml'); puts 'OK'
 # Watch a run to completion (non-zero exit if it fails)
 gh run watch <run-id> --repo mrdavearms/repo-stats --exit-status
 
-# Offline-test the email step (no real mail/API): extract its run: script, then
-# source it with a stubbed curl() — sample JSON for github URLs, return 0 for smtps://.
-ruby -ryaml -e 'puts YAML.load_file(".github/workflows/collect-stats.yml")["jobs"]["collect"]["steps"].find{|s| s["name"]=="Send daily email summary"}["run"]' > /tmp/email_step.sh
-bash -n /tmp/email_step.sh
+# Offline end-to-end check (YAML, failed-fetch guard, email build, warning
+# banner). No API calls, no mail. Evidence in .verify/ (git-ignored).
+# Replaces the old hand recipe, which missed the job-level INSTALLER_REGEX /
+# UPDATER_REGEX and so could "pass" with unbound-variable errors.
+scripts/verify.sh
 ```
 
 ## Original wording of the rewritten sections

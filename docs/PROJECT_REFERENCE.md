@@ -4,7 +4,7 @@ Detail moved word for word from CLAUDE.md on 2026-12-11. CLAUDE.md keeps the rul
 
 ## Architecture
 
-- **Single workflow** (`.github/workflows/collect-stats.yml`) — pure bash/curl/jq, no external Actions beyond `actions/checkout@v5`. Runs daily at 06:00 UTC via cron + manual `workflow_dispatch`.
+- **Single workflow** (`.github/workflows/collect-stats.yml`) — pure bash/curl/jq, no external Actions beyond `actions/checkout@v5`. Runs daily at 06:17 UTC via cron (off the hour to avoid GitHub schedule delays) + manual `workflow_dispatch`.
 - **Two JSON data files** (`data/traffic.json`, `data/releases.json`) — the "database". The Action reads, merges, deduplicates, and commits them back. Git history is the backup.
 - **Single HTML dashboard** (`index.html`) — vanilla HTML/CSS/JS + Chart.js from CDN. No npm, no framework, no build.
 - **HTML email** — sent after each collection run via Gmail SMTP (curl). Dark themed with card layout.

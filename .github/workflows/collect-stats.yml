@@ -2,7 +2,9 @@ name: Collect Repo Stats
 
 on:
   schedule:
-    - cron: '0 6 * * *'  # 06:00 UTC daily (16:00 AEST)
+    # 06:17 UTC daily (16:17 AEST, 17:17 AEDT). Off the hour on purpose: GitHub
+    # delays on-the-hour schedules at busy times (Dec 2026 runs started up to 15 h late).
+    - cron: '17 6 * * *'
   workflow_dispatch:
 
 permissions:

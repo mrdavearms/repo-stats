@@ -39,7 +39,7 @@ There are only three moving parts:
 
 The GitHub Action runs on two triggers:
 
-- **Daily cron** at 06:00 UTC (16:00 AEST)
+- **Daily cron** at 06:17 UTC (16:17 AEST, 17:17 AEDT)
 - **Manual dispatch** — you can trigger it any time from the Actions tab or via CLI:
   ```bash
   gh workflow run collect-stats.yml --repo mrdavearms/repo-stats

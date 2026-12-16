@@ -46866,7 +46866,7 @@
           },
           {
             "name": "latest.yml",
-            "download_count": 38,
+            "download_count": 39,
             "size_bytes": 357,
             "installer": false,
             "updater": true,
@@ -49263,7 +49263,7 @@
       {
         "date": "2026-12-16",
         "total_downloads": 426,
-        "update_checks": 367
+        "update_checks": 368
       }
     ],
     "asset_history": [
@@ -98732,7 +98732,7 @@
           },
           {
             "name": "Locker-Manager-Setup-0.13.4.exe",
-            "download_count": 6,
+            "download_count": 7,
             "size_bytes": 230389574,
             "installer": true,
             "updater": false,
@@ -100355,7 +100355,7 @@
       },
       {
         "date": "2026-12-16",
-        "total_downloads": 108,
+        "total_downloads": 109,
         "update_checks": 217
       }
     ],
@@ -113430,7 +113430,7 @@
             "tag": "v0.13.4",
             "name": "Locker-Manager-Setup-0.13.4.exe",
             "platform": "windows",
-            "download_count": 6
+            "download_count": 7
           },
           {
             "tag": "v0.13.3",

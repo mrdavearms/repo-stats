@@ -1480,6 +1480,11 @@
         "date": "2026-12-24",
         "total": 0,
         "unique": 0
+      },
+      {
+        "date": "2026-12-25",
+        "total": 0,
+        "unique": 0
       }
     ],
     "clones": [
@@ -2962,6 +2967,11 @@
         "date": "2026-12-24",
         "total": 4,
         "unique": 4
+      },
+      {
+        "date": "2026-12-25",
+        "total": 75,
+        "unique": 13
       }
     ],
     "referrers": [
@@ -7224,6 +7234,31 @@
       },
       {
         "date": "2026-12-25",
+        "sources": [
+          {
+            "referrer": "Google",
+            "count": 1,
+            "unique": 1
+          },
+          {
+            "referrer": "download.monoandpoly.com",
+            "count": 1,
+            "unique": 1
+          },
+          {
+            "referrer": "mrdavearms.github.io",
+            "count": 1,
+            "unique": 1
+          },
+          {
+            "referrer": "whs.vic.edu.au",
+            "count": 1,
+            "unique": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-26",
         "sources": [
           {
             "referrer": "Google",
@@ -14868,6 +14903,21 @@
             "unique": 2
           }
         ]
+      },
+      {
+        "date": "2026-12-26",
+        "paths": [
+          {
+            "path": "/mrdavearms/bulk-pdf-extractor-and-generator",
+            "count": 2,
+            "unique": 2
+          },
+          {
+            "path": "/mrdavearms/bulk-pdf-extractor-and-generator/releases/tag/v2.19",
+            "count": 2,
+            "unique": 2
+          }
+        ]
       }
     ],
     "stars": [
@@ -15994,6 +16044,10 @@
       {
         "date": "2026-12-25",
         "count": 2
+      },
+      {
+        "date": "2026-12-26",
+        "count": 2
       }
     ],
     "forks": [
@@ -16820,6 +16874,10 @@
       {
         "date": "2026-12-25",
         "count": 1
+      },
+      {
+        "date": "2026-12-26",
+        "count": 1
       }
     ],
     "watchers": [
@@ -17645,6 +17703,10 @@
       },
       {
         "date": "2026-12-25",
+        "count": 0
+      },
+      {
+        "date": "2026-12-26",
         "count": 0
       }
     ],
@@ -19140,6 +19202,11 @@
         "date": "2026-12-24",
         "total": 0,
         "unique": 0
+      },
+      {
+        "date": "2026-12-25",
+        "total": 0,
+        "unique": 0
       }
     ],
     "clones": [
@@ -20622,6 +20689,11 @@
         "date": "2026-12-24",
         "total": 1,
         "unique": 1
+      },
+      {
+        "date": "2026-12-25",
+        "total": 172,
+        "unique": 34
       }
     ],
     "referrers": [
@@ -24634,6 +24706,16 @@
           {
             "referrer": "github.com",
             "count": 1,
+            "unique": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-26",
+        "sources": [
+          {
+            "referrer": "whs.vic.edu.au",
+            "count": 2,
             "unique": 1
           }
         ]
@@ -32419,6 +32501,16 @@
             "unique": 3
           }
         ]
+      },
+      {
+        "date": "2026-12-26",
+        "paths": [
+          {
+            "path": "/mrdavearms/student-doc-redactor",
+            "count": 3,
+            "unique": 2
+          }
+        ]
       }
     ],
     "stars": [
@@ -33545,6 +33637,10 @@
       {
         "date": "2026-12-25",
         "count": 4
+      },
+      {
+        "date": "2026-12-26",
+        "count": 4
       }
     ],
     "forks": [
@@ -34371,6 +34467,10 @@
       {
         "date": "2026-12-25",
         "count": 1
+      },
+      {
+        "date": "2026-12-26",
+        "count": 1
       }
     ],
     "watchers": [
@@ -35196,6 +35296,10 @@
       },
       {
         "date": "2026-12-25",
+        "count": 1
+      },
+      {
+        "date": "2026-12-26",
         "count": 1
       }
     ],
@@ -36114,6 +36218,11 @@
         "date": "2026-12-24",
         "total": 0,
         "unique": 0
+      },
+      {
+        "date": "2026-12-25",
+        "total": 0,
+        "unique": 0
       }
     ],
     "clones": [
@@ -37011,6 +37120,11 @@
         "date": "2026-12-24",
         "total": 0,
         "unique": 0
+      },
+      {
+        "date": "2026-12-25",
+        "total": 1,
+        "unique": 1
       }
     ],
     "referrers": [
@@ -39095,6 +39209,21 @@
       },
       {
         "date": "2026-12-25",
+        "sources": [
+          {
+            "referrer": "Google",
+            "count": 1,
+            "unique": 1
+          },
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "unique": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-26",
         "sources": [
           {
             "referrer": "Google",
@@ -41708,6 +41837,16 @@
             "unique": 2
           }
         ]
+      },
+      {
+        "date": "2026-12-26",
+        "paths": [
+          {
+            "path": "/mrdavearms/naplan-cohort-tracker",
+            "count": 2,
+            "unique": 2
+          }
+        ]
       }
     ],
     "stars": [
@@ -42361,6 +42500,10 @@
       },
       {
         "date": "2026-12-25",
+        "count": 0
+      },
+      {
+        "date": "2026-12-26",
         "count": 0
       }
     ],
@@ -43016,6 +43159,10 @@
       {
         "date": "2026-12-25",
         "count": 0
+      },
+      {
+        "date": "2026-12-26",
+        "count": 0
       }
     ],
     "watchers": [
@@ -43669,6 +43816,10 @@
       },
       {
         "date": "2026-12-25",
+        "count": 0
+      },
+      {
+        "date": "2026-12-26",
         "count": 0
       }
     ],
@@ -44540,6 +44691,11 @@
         "date": "2026-12-24",
         "total": 0,
         "unique": 0
+      },
+      {
+        "date": "2026-12-25",
+        "total": 1,
+        "unique": 1
       }
     ],
     "clones": [
@@ -45407,6 +45563,11 @@
         "date": "2026-12-24",
         "total": 0,
         "unique": 0
+      },
+      {
+        "date": "2026-12-25",
+        "total": 0,
+        "unique": 0
       }
     ],
     "referrers": [
@@ -46165,6 +46326,10 @@
       },
       {
         "date": "2026-12-25",
+        "sources": []
+      },
+      {
+        "date": "2026-12-26",
         "sources": []
       }
     ],
@@ -46925,6 +47090,16 @@
       {
         "date": "2026-12-25",
         "paths": []
+      },
+      {
+        "date": "2026-12-26",
+        "paths": [
+          {
+            "path": "/mrdavearms/naplan-cohort-tracker-releases",
+            "count": 1,
+            "unique": 1
+          }
+        ]
       }
     ],
     "stars": [
@@ -47554,6 +47729,10 @@
       },
       {
         "date": "2026-12-25",
+        "count": 0
+      },
+      {
+        "date": "2026-12-26",
         "count": 0
       }
     ],
@@ -48185,6 +48364,10 @@
       {
         "date": "2026-12-25",
         "count": 0
+      },
+      {
+        "date": "2026-12-26",
+        "count": 0
       }
     ],
     "watchers": [
@@ -48814,6 +48997,10 @@
       },
       {
         "date": "2026-12-25",
+        "count": 0
+      },
+      {
+        "date": "2026-12-26",
         "count": 0
       }
     ],
@@ -49270,6 +49457,11 @@
         "date": "2026-12-24",
         "total": 0,
         "unique": 0
+      },
+      {
+        "date": "2026-12-25",
+        "total": 0,
+        "unique": 0
       }
     ],
     "clones": [
@@ -49722,6 +49914,11 @@
         "date": "2026-12-24",
         "total": 0,
         "unique": 0
+      },
+      {
+        "date": "2026-12-25",
+        "total": 3,
+        "unique": 1
       }
     ],
     "referrers": [
@@ -50602,6 +50799,21 @@
       },
       {
         "date": "2026-12-25",
+        "sources": [
+          {
+            "referrer": "Google",
+            "count": 2,
+            "unique": 2
+          },
+          {
+            "referrer": "Bing",
+            "count": 1,
+            "unique": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-26",
         "sources": [
           {
             "referrer": "Google",
@@ -51665,6 +51877,21 @@
             "unique": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-26",
+        "paths": [
+          {
+            "path": "/mrdavearms/locker-manager",
+            "count": 3,
+            "unique": 3
+          },
+          {
+            "path": "/mrdavearms/locker-manager/blob/main/README.md",
+            "count": 1,
+            "unique": 1
+          }
+        ]
       }
     ],
     "stars": [
@@ -51966,6 +52193,10 @@
       },
       {
         "date": "2026-12-25",
+        "count": 1
+      },
+      {
+        "date": "2026-12-26",
         "count": 1
       }
     ],
@@ -52269,6 +52500,10 @@
       {
         "date": "2026-12-25",
         "count": 0
+      },
+      {
+        "date": "2026-12-26",
+        "count": 0
       }
     ],
     "watchers": [
@@ -52570,6 +52805,10 @@
       },
       {
         "date": "2026-12-25",
+        "count": 0
+      },
+      {
+        "date": "2026-12-26",
         "count": 0
       }
     ],
